@@ -19,6 +19,18 @@ An example giveaway setup that is hosted on an channel called #giveaways, has 1 
 The Duration is abbreviated like this:
 
 Seconds = s
+
 Minutes = m
+
 Hours = h
+
 Days = d
+
+Use these for your duration in giveaways.
+
+## How to end an giveaway?
+
+Ending an giveaway is easy, all you have to do is do >gend [giveaway message id]. 
+To get the message id, turn on Developer mode in settings, then go to your giveaway message (not what *you* sent, the one that the bot sent!) and copy the id. Then do >gend [message id]!
+
+![](https://i.ibb.co/t29NLJD/Screenshot-2021-04-02-at-9-58-10-PM.png)
